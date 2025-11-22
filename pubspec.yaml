@@ -1,0 +1,38 @@
+name: my_mini_contacts
+description: Application de gestion de contacts avec Flutter et SQLite
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Navigation
+  go_router: ^14.2.0
+  
+  # Base de données SQLite
+  sqflite: ^2.3.2
+  sqflite_common_ffi_web: ^0.4.3+1
+  path: ^1.9.0
+  
+  # Sélection d'images
+  image_picker: ^1.0.7
+  
+  # Lancement d'URLs (WhatsApp, téléphone)
+  url_launcher: ^6.2.5
+  
+  # Icônes Material
+  cupertino_icons: ^1.0.6
+
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
